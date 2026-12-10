@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Result - MUTHIYA ABDULLA IKBALBHAI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom styling to match the teal marksheet grid aesthetic and borders */
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f4f6f8;
+      color: #111827;
+      margin: 0;
+      padding: 0;
+    }
+
+    .teal-panel {
+      background-color: #17a2b8;
+    }
+
+    .grid-cell {
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .student-photo {
+      width: 140px;
+      height: 185px;
+      object-fit: cover;
+      border: 2px solid rgba(255, 255, 255, 0.5);
+    }
+  </style>
+</head>
+<body class="min-h-screen w-full overflow-x-hidden">
+  <!-- Main responsive layout container -->
+  <div class="w-full min-h-screen flex flex-col lg:flex-row">
+    <!-- Left / Primary Teal Marksheet Section -->
+    <section class="teal-panel text-[#111827] w-full lg:w-[68%] flex-shrink-0">
+      <!-- Top Student Details Table -->
+      <div class="w-full overflow-x-auto">
+        <table class="w-full border-collapse text-xs sm:text-sm">
+          <tbody>
+            <!-- Enrollment & Course Name -->
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium w-[28%] sm:w-[26%]">
+                ENROLLMENT NO : <span class="font-bold ml-1">RSEI-012504294</span>
+              </td>
+              <td class="grid-cell px-3 py-2.5 font-medium">
+                COURSE NAME: <span class="font-bold ml-1">COURSE ON COMPUTER CONCEPT (CCC)</span>
+              </td>
+            </tr>
+
+            <!-- Franchise Code -->
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium">Franchise Code.</td>
+              <td class="grid-cell px-3 py-2.5 font-normal">RSEI-01</td>
+            </tr>
+
+            <!-- Photo Row -->
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium align-top">Photo</td>
+              <td class="grid-cell px-3 py-4">
+                <div class="flex justify-center items-center py-1">
+                  <img
+                    src="https://placehold.co/140x185/e5e7eb/1f2937?text=ABDULLA+PHOTO"
+                    alt="MUTHIYA ABDULLA IKBALBHAI Photo"
+                    class="student-photo rounded-none"
+                    onerror="this.onerror=null;this.src='https://placehold.co/140x185/e5e7eb/1f2937?text=STUDENT+PHOTO';"
+                  />
+                </div>
+              </td>
+            </tr>
+
+            <!-- Student's Name (Updated as requested) -->
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium">Student's Name</td>
+              <td id="display-student-name" class="grid-cell px-3 py-2.5 font-normal uppercase">
+                MUTHIYA ABDULLA IKBALBHAI
+              </td>
+            </tr>
+
+            <!-- Father's Name -->
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium">Father's Name</td>
+              <td id="display-father-name" class="grid-cell px-3 py-2.5 font-normal uppercase">
+                KHANT MAHESHBHAI
+              </td>
+            </tr>
+
+            <!-- Mother's Name -->
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium">Mother's Name</td>
+              <td class="grid-cell px-3 py-2.5 font-normal uppercase">
+                MONIBEN
+              </td>
+            </tr>
+
+            <!-- DOB -->
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium">DOB</td>
+              <td class="grid-cell px-3 py-2.5 font-normal">
+                05-12-2005
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Student's Result Heading -->
+      <div class="px-3 pt-3 pb-2">
+        <h2 class="text-lg sm:text-xl font-bold text-[#111827] tracking-tight">
+          Student's Result
+        </h2>
+      </div>
+
+      <!-- Subject Marks Table -->
+      <div class="w-full overflow-x-auto">
+        <table class="w-full border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr>
+              <th class="grid-cell px-3 py-2.5 text-left font-semibold w-[28%] sm:w-[26%]">Paper Name</th>
+              <th class="grid-cell px-3 py-2.5 text-left font-semibold w-[18%]">Total Theory</th>
+              <th class="grid-cell px-3 py-2.5 text-left font-semibold w-[20%]">Obtained Theory</th>
+              <th class="grid-cell px-3 py-2.5 text-left font-semibold w-[17%]">Total Practical</th>
+              <th class="grid-cell px-3 py-2.5 text-left font-semibold w-[17%]">Obtained Practical</th>
+            </tr>
+          </thead>
+          <tbody id="marks-tbody">
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium">Computer Fundamental ,Typing Master</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">50</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">37</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">50</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">38</td>
+            </tr>
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium">Windows Operating System</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">50</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">38</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">50</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">38</td>
+            </tr>
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium">MS-Office</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">50</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">36</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">50</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">38</td>
+            </tr>
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium">Printer &amp; Installing</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">50</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">37</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">50</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">37</td>
+            </tr>
+            <tr>
+              <td class="grid-cell px-3 py-2.5 font-medium">Internet</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">50</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">36</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">50</td>
+              <td class="grid-cell px-3 py-2.5 font-medium">38</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2" class="grid-cell px-3 py-2.5 text-center font-semibold">
+                Grand Total : 373/500
+              </td>
+              <td colspan="1" class="grid-cell px-3 py-2.5 text-center font-semibold">
+                Grade : A
+              </td>
+              <td colspan="2" class="grid-cell px-3 py-2.5 text-center font-semibold">
+                Marks in Percentage : 74.6%
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- Right Sidebar: Check Certificate / Marksheet -->
+    <aside class="w-full lg:w-[32%] bg-white p-5 sm:p-6 flex flex-col justify-start">
+      <div class="w-full bg-white border border-gray-200 rounded-md p-5 sm:p-6 shadow-xs">
+        <h3 class="text-lg sm:text-xl font-semibold text-gray-800 mb-5">
+          Check Certificate / Marksheet
+        </h3>
+
+        <form id="check-form" class="space-y-4">
+          <div>
+            <label for="reg-number" class="block text-sm font-medium text-gray-700 mb-1.5">
+              Registration Number
+            </label>
+            <input
+              type="text"
+              id="reg-number"
+              name="regNumber"
+              placeholder="Enter Registration Number"
+              class="w-full px-3 py-2 text-sm text-gray-800 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            />
+          </div>
+
+          <div>
+            <label for="father-name" class="block text-sm font-medium text-gray-700 mb-1.5">
+              Father's Name
+            </label>
+            <input
+              type="text"
+              id="father-name"
+              name="fatherName"
+              placeholder="Enter Father's Name"
+              class="w-full px-3 py-2 text-sm text-gray-800 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            />
+          </div>
+
+          <div class="pt-1">
+            <button
+              type="submit"
+              class="px-4 py-2 text-sm font-medium text-white bg-[#0d6efd] hover:bg-blue-600 active:bg-blue-700 rounded transition-colors cursor-pointer"
+            >
+              Check Now
+            </button>
+          </div>
+
+          <!-- Inline status message box (avoids alert()) -->
+          <div
+            id="status-message"
+            class="hidden mt-3 p-3 text-xs sm:text-sm rounded border bg-blue-50 text-blue-900 border-blue-200"
+            role="status"
+          ></div>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Floating WhatsApp Badge in Bottom-Left Corner -->
+  <a
+    href="#whatsapp-support"
+    id="whatsapp-btn"
+    aria-label="WhatsApp Support"
+    class="fixed bottom-3 left-3 z-50 w-10 h-10 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-md transition-transform hover:scale-105"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.473 1.328 4.984L2 22l5.18-1.359c1.461.797 3.109 1.219 4.851 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.828 14.148c-.242.68-1.406 1.305-1.93 1.383-.5.078-1.148.109-1.852-.117-.422-.133-.969-.313-1.672-.609-2.938-1.266-4.859-4.219-5.008-4.414-.148-.195-1.195-1.586-1.195-3.023s.75-2.141 1.016-2.438c.266-.297.578-.375.773-.375.195 0 .391.008.563.016.18.008.422-.07.664.508.25.594.844 2.063.922 2.211.078.148.125.328.023.523-.094.203-.148.328-.297.5-.148.172-.313.391-.445.523-.148.148-.305.313-.133.609.172.297.766 1.266 1.648 2.047 1.133 1.008 2.086 1.32 2.383 1.469.297.148.469.125.641-.078.18-.195.734-.852.93-1.148.195-.297.391-.25.656-.148.266.094 1.688.797 1.977.938.289.148.484.219.555.344.078.125.078.719-.164 1.398z"/>
+    </svg>
+  </a>
+
+  <script>
+    /**
+     * Handles form submission for checking certificate / marksheet records
+     * without using native browser alerts.
+     */
+    (function () {
+      const form = document.getElementById('check-form');
+      const regInput = document.getElementById('reg-number');
+      const fatherInput = document.getElementById('father-name');
+      const statusBox = document.getElementById('status-message');
+      const whatsappBtn = document.getElementById('whatsapp-btn');
+
+      function showStatus(text, isError) {
+        statusBox.textContent = text;
+        statusBox.classList.remove('hidden', 'bg-blue-50', 'text-blue-900', 'border-blue-200', 'bg-red-50', 'text-red-900', 'border-red-200');
+        if (isError) {
+          statusBox.classList.add('bg-red-50', 'text-red-900', 'border-red-200');
+        } else {
+          statusBox.classList.add('bg-blue-50', 'text-blue-900', 'border-blue-200');
+        }
+      }
+
+      if (form) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          try {
+            const regVal = (regInput.value || '').trim();
+            const fatherVal = (fatherInput.value || '').trim();
+
+            if (!regVal && !fatherVal) {
+              showStatus('Please enter a Registration Number or Father\'s Name to search.', true);
+              return;
+            }
+
+            if (regVal.toUpperCase() === 'RSEI-012504294') {
+              showStatus('Record found for MUTHIYA ABDULLA IKBALBHAI (Enrollment: RSEI-012504294).', false);
+            } else {
+              showStatus(
+                'Showing current marksheet record for MUTHIYA ABDULLA IKBALBHAI (Enrollment: RSEI-012504294).',
+                false
+              );
+            }
+          } catch (err) {
+            showStatus('Unable to process search request at this moment.', true);
+          }
+        });
+      }
+
+      if (whatsappBtn) {
+        whatsappBtn.addEventListener('click', function (event) {
+          event.preventDefault();
+          showStatus('Support inquiry opened for Student: MUTHIYA ABDULLA IKBALBHAI.', false);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
